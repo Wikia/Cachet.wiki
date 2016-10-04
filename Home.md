@@ -18,3 +18,11 @@ another thing about the `.env` file is
 `APP_DEBUG=true`
 
 might come in handy as well ;)
+
+# No User?
+```
+$ php artisan tinker
+>>> \CachetHQ\Cachet\Models\User::create([
+    "username"=>"admin","password"=>"test","active"=>1, "level"=>1,"email"=>"me@fandom.com"
+]);
+```
