@@ -1,4 +1,7 @@
 # Wikia Status Page
+`./afterdeploy` is a script that clears all cache and re-compiles the php code for optimization.
+
+
 to install & run:
 
 1. copy `.env.example` to `.env` and fill out the required parameters
