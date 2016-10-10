@@ -1,3 +1,3 @@
 blank page?
 
-`chmod -R 644 storage`
+`chmod -R 664 storage`
