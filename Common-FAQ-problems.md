@@ -4,7 +4,6 @@
 
 # Tests are failing?
 
-try:
 
 ```
 php artisan clear-compiled
