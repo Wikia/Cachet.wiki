@@ -1,8 +1,8 @@
-blank page?
+# blank page?
 
 `chmod -R 664 storage`
 
-Tests are failing?
+# Tests are failing?
 
 try:
 
